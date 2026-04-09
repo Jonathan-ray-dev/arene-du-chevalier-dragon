@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="public/assets/css/styles.css">
+        <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+        <meta name="description" content="">
+        <title>doccument</title>
+        
+    </head>
+
+    <body class="body"> 
+
+        <div class="container-title">
+                <div class="title">
+                    <h1 class="primary-title">L'arène du Chevalier-Dragon</h1>
+                </div>
+            </div>
+        
+        <div class="zone-de-jeux">
+
+            <form class="formulaire">
+
+                <div class="choix-du-heros">
+                    <label for="nom">Nom du Héros:</label>
+                    <input type="text" id="nom" placeholder="Nom du héros :">
+                    <span id="nom-error" class="error-span"></span>
+                    <div class="container-classe-du-heros">
+                        <label for="guerrier" name="guerrier">Guerrier</label>
+                        <input type="radio" name="classe" id="guerrier" value="guerrier">
+                        <label for="mage" name="mage">Mage</label>
+                        <input type="radio" name="classe" id="mage" value="mage">
+                        <label for="archer" name="archer">Archer</label>
+                        <input type="radio" name="classe" id="archer" value="archer">
+                        <span id="classe-error" class="error-span"></span>
+                    </div>
+                    <div class="container-energie-magique">
+                        <label for="energie-magique">Énergie magique :</label>
+                        <select id="energie-magique" name="energie-magique">
+                        <option value="black">Noir</option>
+                        <option value="red">Rouge</option>
+                        <option value="blue">Bleu</option>
+                        <option value="green">Vert</option>
+                        <option value="purple">Violet</option>
+                        <option value="gold">Or</option>
+                        </select>
+                    </div>
+                    <div class="container-puissance">
+                    <label for="puissance">Puissance :</label>
+                    <input type="range" id="puissance" name="puissance" min="10" max="100" value="50">
+                    <span id="valeurPuissance">50</span>
+                    </div>
+                    <div class="container-bouclier">
+                        <label for="bouclier">Porter un bouclier ?</label>
+                        <input type="checkbox" id="bouclier" name="bouclier">
+                    </div>
+                    <button type="submit" class="btn-lancer-attaque">Lancer l'Attaque !</button>
+                </div>
+            </form>
+
+            <div class="zone-de-combat">
+
+                <div class="barre-de-vie-container">
+                    <span class="nom-ennemi">Dragon noir</span>
+                    <div class="barre-de-vie-dragon"></div>
+                </div>
+
+                <div class="arene">
+                    <img id="dragon" src="public/assets/img/dragon-2.png" alt="Dragon">
+                    <div class="hero-zone">
+                        <img id="bouclier-image" src="public/assets/img/bouclier.png" alt="Bouclier">
+                        <img id="personnage" src="public/assets/img/guerrier-2.png" alt="Personnage du héros">
+                    </div>
+                </div>
+
+                <button id="btn-attaquer" type="button">ATTAQUER ⚔️</button>
+                <p id="message-combat"></p>
+
+                <h2 class="nom-affiche">Nom du héros</h2>
+
+            </div>
+
+            <div class="zone-de-loot">
+
+            </div>
+
+
+        </div>
+
+        
+        <script src="script.js"></script>
+    </body>
+
+</html>
+
